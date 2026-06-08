@@ -12,10 +12,10 @@
 </head>
 <body>
     <header class="navbar">
-        <div class="logo">SEK.</div>
+        <a href="#hero" class="logo">SEK.</a>
         <nav>
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
+                <li><a href="#hero">About</a></li>
                 <li><a href="#work">Work</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -34,30 +34,12 @@
                 <p class="subtitle">Hello, I am</p>
                 <h1 class="title">Senem Elif Korkmaz</h1>
                 <p class="description">Media and Communication Student | Video Editor</p>
-                <a href="#contact" class="btn primary-btn">Get In Touch</a>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p>I am a first-year Media and Communication student and a graduate of a radio television vocational high school.</p>
-                        <p>I have valuable internship experience in the media field, which has given me a strong foundation in production and communication.</p>
-                        <p>I can use Adobe Premiere Pro to a limited extent, and I am continuously eager to learn and improve my skills in video editing and content creation.</p>
-                    </div>
-                    <div class="skills">
-                        <h3>Skills</h3>
-                        <ul class="skills-list">
-                            <li>Media & Communication</li>
-                            <li>Radio & Television</li>
-                            <li>Adobe Premiere Pro</li>
-                            <li>Content Creation</li>
-                        </ul>
-                    </div>
+                <div class="hero-about">
+                    <p>I am a first-year Media and Communication student and a graduate of a radio television vocational high school.</p>
+                    <p>I have valuable internship experience in the media field, which has given me a strong foundation in production and communication.</p>
+                    <p>I can use Adobe Premiere Pro to a limited extent, and I am continuously eager to learn and improve my skills in video editing and content creation.</p>
                 </div>
+                <a href="#contact" class="btn primary-btn">Get In Touch</a>
             </div>
         </section>
 
@@ -66,6 +48,62 @@
             <div class="container">
                 <h2 class="section-title">My Work</h2>
                 <div class="work-grid">
+                    <div class="work-card">
+                        <img src="images/lilielifs.png" alt="Lilielifs Logo Design" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>Lilielifs Logo</h3>
+                            <p>Logo design featuring a yellow lily flower on a purple background.</p>
+                        </div>
+                    </div>
+                    <div class="work-card">
+                        <img src="images/luvwithbale.png" alt="Luvwithbale Logo Design" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>Luvwithbale Logo</h3>
+                            <p>Minimalist ballerina logo design.</p>
+                        </div>
+                    </div>
+                    <div class="work-card">
+                        <img src="images/bts-arirang.png" alt="BTS World Tour Arirang Poster" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>BTS World Tour Poster</h3>
+                            <p>Fan-made concert poster design for BTS World Tour: Arirang.</p>
+                        </div>
+                    </div>
+                    <div class="work-card">
+                        <img src="images/pool-party.png" alt="MUI Pool Party Poster" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>Pool Party Poster</h3>
+                            <p>Event poster design for MUI Tesisleri Pool Party.</p>
+                        </div>
+                    </div>
+                    <div class="work-card">
+                        <img src="images/match-day.jpg" alt="Match Day Poster" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>Match Day Poster</h3>
+                            <p>Sports poster design for Match Day at Atatürk Olimpiyat Stadyumu.</p>
+                        </div>
+                    </div>
+                    <div class="work-card">
+                        <img src="images/street-food.png" alt="Street Food Festival Poster" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>Street Food Festival Poster</h3>
+                            <p>Poster design for the Street Food Festival in Yenikapı.</p>
+                        </div>
+                    </div>
+                    <div class="work-card">
+                        <img src="images/candle-workshop.png" alt="Candle Workshop Poster" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>Candle Workshop Poster</h3>
+                            <p>Event poster design for Jo Malone Candle Workshop.</p>
+                        </div>
+                    </div>
+                    <div class="work-card">
+                        <img src="images/film-festival.png" alt="Film Festival 2026" class="work-img">
+                        <div class="work-card-inner">
+                            <h3>Film Festival 2026 Poster</h3>
+                            <p>Poster design for the Traditional Film Festival 2026.</p>
+                        </div>
+                    </div>
                     <div class="work-card">
                         <img src="images/cookie-drink.png" alt="Cookie Drink Ad" class="work-img">
                         <div class="work-card-inner">
@@ -76,15 +114,8 @@
                     <div class="work-card">
                         <img src="images/cookie-discount.png" alt="Cookie Discount Campaign" class="work-img">
                         <div class="work-card-inner">
-                            <h3>Cookie Discount Campaign</h3>
+                            <h3>Cookie Discount Campaign Ad</h3>
                             <p>Promotional material for a 20% discount on all cookies.</p>
-                        </div>
-                    </div>
-                    <div class="work-card">
-                        <img src="images/film-festival.png" alt="Film Festival 2026" class="work-img">
-                        <div class="work-card-inner">
-                            <h3>Film Festival 2026</h3>
-                            <p>Poster design for the Traditional Film Festival 2026.</p>
                         </div>
                     </div>
                 </div>
@@ -107,6 +138,13 @@
     <footer>
         <p>&copy; 2024 Senem Elif Korkmaz. All rights reserved.</p>
     </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
 
     <script src="script.js"></script>
 </body>

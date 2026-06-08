@@ -8,7 +8,7 @@ hamburger.addEventListener('click', () => {
 });
 
 // Close mobile nav when a link is clicked
-document.querySelectorAll('.nav-links a').forEach(link => {
+document.querySelectorAll('.nav-links a, .logo').forEach(link => {
     link.addEventListener('click', () => {
         hamburger.classList.remove('active');
         navLinks.classList.remove('active');
@@ -39,7 +39,7 @@ window.addEventListener('scroll', () => {
 });
 
 // Simple Scroll Reveal Animation
-const revealElements = document.querySelectorAll('.work-card, .about-text, .skills');
+const revealElements = document.querySelectorAll('.work-card, .hero-about');
 
 const revealOnScroll = () => {
     const windowHeight = window.innerHeight;
@@ -64,3 +64,35 @@ revealElements.forEach(element => {
 window.addEventListener('scroll', revealOnScroll);
 // Trigger once on load
 revealOnScroll();
+
+// Lightbox Logic
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const lightboxCaption = document.getElementById('lightbox-caption');
+const lightboxClose = document.querySelector('.lightbox-close');
+
+document.querySelectorAll('.work-card img').forEach(image => {
+    image.style.cursor = 'pointer'; // Show pointer cursor on hover
+    image.addEventListener('click', () => {
+        lightbox.style.display = 'flex';
+        lightboxImg.src = image.src;
+        lightboxImg.alt = image.alt;
+        
+        // Extract the title from the h3 element inside the same work-card
+        const cardInner = image.nextElementSibling;
+        const captionText = cardInner.querySelector('h3').textContent;
+        lightboxCaption.textContent = captionText;
+    });
+});
+
+// Close lightbox when clicking the (X) button
+lightboxClose.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+});
+
+// Close lightbox when clicking outside the image container
+lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) {
+        lightbox.style.display = 'none';
+    }
+});
